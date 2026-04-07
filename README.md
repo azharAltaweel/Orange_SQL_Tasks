@@ -1,1 +1,2 @@
-# Orange_SQL_Tasks
+# SQL_Tasks
+#Online Store Database
